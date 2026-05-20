@@ -75,8 +75,6 @@ Your ECS tasks must have **ECS Exec** enabled. This is configured in your task d
 
 ## 🚀 Installation
 
-### Using pipx (Recommended)
-
 [pipx](https://github.com/pypa/pipx) installs CLI tools in isolated environments, avoiding conflicts:
 
 ```sh
@@ -88,26 +86,11 @@ pipx ensurepath
 pipx install ecs-shell
 ```
 
-### Using pip
-
-```sh
-# Install globally
-pip install ecs-shell
-
-# Or in a virtual environment
-python3 -m venv venv
-source venv/bin/activate
-pip install ecs-shell
-```
-
-### Upgrade
+**Upgrading**
 
 ```sh
 # With pipx
 pipx upgrade ecs-shell
-
-# With pip
-pip install --upgrade ecs-shell
 ```
 
 ## 📖 Usage
@@ -146,7 +129,7 @@ source venv/bin/activate
 # Install dependencies
 make install-deps
 
-# Install ecs-shell in development mode
+# Install ecs-shell globally, from source
 make local-install
 ```
 
