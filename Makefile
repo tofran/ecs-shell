@@ -18,5 +18,5 @@ install-deps: ## Install python dependencies
 	pip install -r requirements.dev.txt
 
 setup-venv: ## Setup a local venv
-	python3 -m venv venv
-	# Don't forget to activate your env. For bash/zsh run `source ./venv/bin/activate` or for fish run `source ./venv/bin/activate.fish`
+	python3 -m venv env
+	# Don't forget to activate your env. For bash/zsh run `source ./env/bin/activate` or for fish run `source ./env/bin/activate.fish`
